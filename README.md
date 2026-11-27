@@ -11,18 +11,12 @@ SpaceFormer improves camera-only multi-view 3D detection with three components:
 - **Semantics-guided Depth Estimation**, which uses semantic information to suppress background interference in depth prediction.
 - **Spatial Position Embedding**, which combines geometric position and polar spatial cues for more accurate 3D localization.
 
-![SpaceFormer architecture](assets/arch.jpg)
-
 ## Results and model zoo
 
 | Backbone | Input size | Epochs | Split | mAP | NDS | Config | Checkpoint |
 |---|---:|---:|---|---:|---:|---|---|
 | ResNet-101 | 512 × 1408 | 90 | nuScenes val | 49.4 | 58.9 | [config](projects/configs/spaceformer_r101_1408_90e.py) | [CUMT Cloud](https://pan.cumt.edu.cn/share/85b173a3368b5ccef3f73b5d36) |
 | V2-99 | 640 × 1600 | 60 | nuScenes test | 55.5 | 62.9 | [config](projects/configs/spaceformer_vov_1600_60e_trainval.py) | [CUMT Cloud](https://pan.cumt.edu.cn/share/85b173a3368b5ccef3f73b5d36) |
-
-The server archive contains a verified V2-99 checkpoint named **SpaceFormer_V2-99_640x1600_iter21096.pth**. Its SHA-256 is:
-
-    3ab6b220955e2fdcbb343c8dcbcf2149d38f606ae227e5b63dc7855b941972b8
 
 ## Installation
 
